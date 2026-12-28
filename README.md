@@ -1,12 +1,9 @@
 # Từ Điển Anh–Việt ứng dụng Cây AVL (C++)
 
-Đồ án học phần **Cấu trúc Dữ liệu & Giải thuật** — Trường Đại học Công Thương TP.HCM (HUIT).
+Đồ án học phần **Cấu trúc Dữ liệu & Giải thuật** — HUIT.
 
-## Tính năng chính
-- Lưu trữ và tra cứu từ vựng Anh–Việt bằng **Cây tìm kiếm nhị phân cân bằng AVL** với độ phức tạp tìm kiếm, thêm, xóa `O(log n)`.
-- Tự động cân bằng cây (LL, RR, LR, RL rotations) sau mỗi thao tác chèn/xóa.
-- Đọc/ghi dữ liệu từ file từ điển `dic.txt`, xử lý chuỗi chuẩn hóa.
-- Thêm mới, chỉnh sửa, xóa và tìm kiếm từ vựng trên console.
-
-## Công nghệ sử dụng
-- C++, Cấu trúc dữ liệu cây AVL, Visual Studio (`.sln` / `.vcxproj`)
+## Nâng cấp v2 (Chuẩn kỹ sư & Ràng buộc chặt)
+- **Sửa lỗi cân bằng gốc** trong `InsertAVLNode` (trả về chiều cao đúng sau xoay LL/RR/LR/RL).
+- **An toàn bộ nhớ & nhập liệu:** thay `strcpy`/`gets_s`/`scanf` bằng `ReadLineTrimmed`/`ReadMenuChoice`, mở rộng buffer `Vocabulary[64]`/`Meaning[160]`.
+- **Ràng buộc & cảnh báo:** cấm rỗng, cấm dấu `:` (bảo vệ định dạng `dic.txt`), cảnh báo khi cắt chuỗi, xác nhận `(Y/N)` trước khi xóa.
+- **Tính năng mới:** Cập nhật nghĩa từ (`5`), tìm kiếm theo tiền tố (`6`), màu console ANSI (`[BalanceFactor | Height]`) và cờ tự kiểm thử `--test` (`AVL_SELF_CHECK_OK`).
