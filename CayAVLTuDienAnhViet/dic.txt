@@ -1,0 +1,12 @@
+father: cha, ba, bo
+brother: anh trai, em trai
+aunt: co, di, thim
+cousin: anh em ho, chi em ho
+mother: me, ma
+grandma: ba, ba noi, ba ngoai
+grandpa: ong, ong noi, ong ngoai
+sister: chi gai, em gai
+parents: ba ma, cha me, bo me
+uncle: bac, chu
+daughter-in-law: con dau
+usualy: thuong xuyen
